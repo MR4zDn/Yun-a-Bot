@@ -2,7 +2,11 @@
 
 <img src="https://files.catbox.moe/fnz3pe.png" width="100%" alt="Yuna Bot">
 
-# 🌸 Yuna Bot
+<br>
+
+<a href="#-sobre-a-yuna">
+  <img src="./title.svg" width="520" alt="Yuna Bot">
+</a>
 
 **Gestão e Automação de Grupos no WhatsApp** · *Fofa, rápida e organizada*
 
