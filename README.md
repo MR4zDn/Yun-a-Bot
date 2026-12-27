@@ -43,7 +43,7 @@ O código-fonte da **Yuna Bot** não é público neste repositório. Para acesso
 
 <div align="center">
 
-**Yuna Bot** 🌸 *Automação, organização e carinho.*  
+**Yuna Bot** 🌸 *Automação, organização.*  
 © 2026 M4rzzDnz. All rights reserved.
 
 </div>
