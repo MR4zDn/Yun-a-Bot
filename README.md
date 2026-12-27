@@ -1,65 +1,53 @@
 <div align="center">
 
-<img src="https://files.catbox.moe/fnz3pe.png" width="100%" alt="Yuna Bot Banner">
+<img src="https://files.catbox.moe/fnz3pe.png" width="100%" alt="Yuna Bot">
 
-# 🌸 Yuna Bot
+<br>
 
-**WhatsApp Group Management & Automation**
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=28&pause=1400&color=F472B6&center=true&vCenter=true&width=520&lines=🌸+Yuna+Bot+%E2%9C%A8;Gest%C3%A3o+e+Automa%C3%A7%C3%A3o+de+Grupos;Fofa%2C+r%C3%A1pida+e+organizada" alt="Yuna Bot Animated Title">
 
-*Uma assistente de automação criada para facilitar a gestão e interação em grupos.*
+<br>
 
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://api.whatsapp.com/send/?phone=351912163759&text=Oi%20M4rzzDnz!)
+[![Status](https://img.shields.io/badge/Status-Private%20%2F%20Active-ff85c0?style=for-the-badge)](#disponibilidade)
+[![Platform](https://img.shields.io/badge/WhatsApp-Automation-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://api.whatsapp.com/send/?phone=351912163759&text=Oi%20M4rzzDnz!)
+[![GitHub](https://img.shields.io/badge/Dev-M4rzzDnz-c084fc?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MR4zDn)
 
 </div>
 
 ---
 
-## ✨ Sobre o projeto
+## ✨ Sobre a Yuna
 
-A **Yuna Bot** é um projeto de automação para WhatsApp, desenvolvido com o objetivo de oferecer ferramentas práticas de administração, moderação e interação em grupos.
+A **Yuna Bot** é a tua assistente de automação para WhatsApp — pensada para deixar grupos mais leves, seguros e fáceis de administrar sem perder o toque acolhedor.
 
-Com diversos comandos e funcionalidades, a Yuna procura tornar a gestão de comunidades mais simples e organizada.
+> *"Menos bagunça nos chats, mais fluidez no dia a dia."* 🌷
 
-## ⚙️ Funcionalidades
+## 🎀 O que ela faz
 
-- Administração e moderação de grupos.
-- Gestão de membros e permissões.
-- Sistema de advertências.
-- Ferramentas de proteção e segurança.
-- Comandos de interação e entretenimento.
-- Sistemas de automação.
-- Ferramentas adicionais para administradores.
+| Área | Destaques |
+| :--- | :--- |
+| 🛡️ **Moderação** | Administração de grupos, permissões e sistema de advertências |
+| 🔒 **Proteção** | Ferramentas de segurança e prevenção contra abusos |
+| 🎉 **Comunidade** | Comandos de interação, entretenimento e utilidades para admins |
+| ⚡ **Automação** | Rotinas práticas para manter o servidor/grupo em ordem |
 
-## 📸 Preview
+## 🔒 Disponibilidade
 
-<div align="center">
+O código-fonte da **Yuna Bot** não é público neste repositório. Para acesso, parcerias ou dúvidas, fala diretamente com o desenvolvedor.
 
-<img src="https://files.catbox.moe/fnz3pe.png" width="85%" alt="Yuna Bot Preview">
+## 💌 Contacto
 
-</div>
-
-## 📦 Disponibilidade
-
-O código-fonte da Yuna não está disponível publicamente neste repositório.
-
-Para informações sobre acesso, distribuição ou outras questões relacionadas com o projeto, entra em contacto diretamente com o desenvolvedor.
-
-## 📱 Contacto
-
-**Desenvolvedor:** M4rzzDnz
-
-**WhatsApp:** [Entrar em contacto](https://api.whatsapp.com/send/?phone=351912163759&text=Oi%20M4rzzDnz!)
-
-**GitHub:** [MR4zDn](https://github.com/MR4zDn)
+- **Criador:** M4rzzDnz
+- **WhatsApp:** [Enviar mensagem](https://api.whatsapp.com/send/?phone=351912163759&text=Oi%20M4rzzDnz!)
+- **GitHub:** [MR4zDn](https://github.com/MR4zDn)
 
 ---
 
 <div align="center">
 
-**Yuna Bot** 🌸
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:f472b6,100:c084fc&height=95&section=footer" width="100%" alt="Footer Wave">
 
-*Automação, organização e simplicidade.*
-
+**Yuna Bot** 🌸 *Automação, organização e carinho.*  
 © 2026 M4rzzDnz. All rights reserved.
 
 </div>
