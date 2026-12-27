@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# WhatsApp sessions and authentication
+sessions/
+session/
+auth_info/
+auth_info_baileys/
+baileys_auth_info/
+creds.json
+*.session
+
+# Temporary files
+tmp/
+temp/
+cache/
+logs/
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+
+# Private configuration
+config.private.js
+config.local.js
+
+# Backups
+*.bak
+*.old
+*.backup
