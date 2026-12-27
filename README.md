@@ -5,7 +5,7 @@
 <br>
 
 <a href="#-sobre-a-yuna">
-  <img src="./title.svg" width="520" alt="Yuna Bot">
+  <img src="https://files.catbox.moe/jwolxb.gif" width="520" alt="Yuna Bot">
 </a>
 
 **Gestão e Automação de Grupos no WhatsApp** · *Fofa, rápida e organizada*
