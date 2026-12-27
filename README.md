@@ -1,65 +1,111 @@
- <div align="center">
+&#x20;\<div align="center">
 
-<img src="assets/banner.png" width="100%" alt="Yuna Bot Banner">
+\<img src="assets/menu.png" width="90%" alt="Yuna Bot">
+
+\<br>
+
+\<img src="[https://img.shields.io/badge/YUNA-BOT-ec83b5?style=flat-square&labelColor=fce8f2](https://img.shields.io/badge/YUNA-BOT-ec83b5?style=flat-square\&labelColor=fce8f2)">
+\<img src="[https://img.shields.io/badge/WHATSAPP-AUTOMATION-25D366?style=flat-square&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WHATSAPP-AUTOMATION-25D366?style=flat-square\&logo=whatsapp\&logoColor=white)">
+
+\<br>\<br>
 
 # 🌸 Yuna Bot
 
-**WhatsApp Group Management & Automation**
+### A little assistant, making every group better.
 
-*Uma assistente de automação criada para facilitar a gestão e interação em grupos.*
+Uma assistente de automação para WhatsApp, desenvolvida para tornar a administração, moderação e interação em comunidades mais simples.
 
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/351XXXXXXXXX)
+\<br>
 
-</div>
+\<a href="[https://api.whatsapp.com/send/?phone=351912163759&text=Oi%20M4rzzDnz](https://api.whatsapp.com/send/?phone=351912163759\&text=Oi%20M4rzzDnz)!">
+\<img src="[https://img.shields.io/badge/CONTACTAR_DESENVOLVEDOR-ec83b5?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/CONTACTAR_DESENVOLVEDOR-ec83b5?style=for-the-badge\&logo=whatsapp\&logoColor=white)">
+\</a>
+
+\</div>
 
 ---
 
-## ✨ Sobre o projeto
+\<div align="center">
 
-A **Yuna Bot** é um projeto de automação para WhatsApp, desenvolvido com o objetivo de oferecer ferramentas práticas de administração, moderação e interação em grupos.
+## ♡ About Yuna
 
-Com diversos comandos e funcionalidades, a Yuna procura tornar a gestão de comunidades mais simples e organizada.
+\</div>
 
-## ⚙️ Funcionalidades
+A **Yuna Bot** é um projeto de automação para WhatsApp, criado para oferecer ferramentas práticas e eficientes na gestão de grupos.
 
-- Administração e moderação de grupos.
-- Gestão de membros e permissões.
-- Sistema de advertências.
-- Ferramentas de proteção e segurança.
-- Comandos de interação e entretenimento.
-- Sistemas de automação.
-- Ferramentas adicionais para administradores.
+Com funcionalidades dedicadas à administração, proteção e entretenimento, a Yuna ajuda a manter comunidades mais organizadas e dinâmicas.
 
-## 📸 Preview
+## ✧ Features
 
-<div align="center">
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-<img src="assets/preview.png" width="85%" alt="Yuna Bot Preview">
+### 🛡️ Administração
 
-</div>
+- Gestão de membros
+- Gestão de administradores
+- Sistema de advertências
+- Ferramentas de moderação
 
-## 📦 Disponibilidade
+\</td>
+\<td width="50%" valign="top">
+
+### 🔒 Proteção
+
+- Moderação automática
+- Proteção de grupos
+- Ferramentas de segurança
+- Gestão de permissões
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### 🎀 Interação
+
+- Comandos de entretenimento
+- Brincadeiras e interações
+- Sistemas de diversão
+
+\</td>
+\<td width="50%" valign="top">
+
+### ⚙️ Automação
+
+- Comandos utilitários
+- Ferramentas administrativas
+- Recursos adicionais
+
+\</td> \</tr> \</table>
+
+---
+
+\<div align="center">
+
+## ✿ Availability
 
 O código-fonte da Yuna não está disponível publicamente neste repositório.
 
-Para informações sobre acesso, distribuição ou outras questões relacionadas com o projeto, entra em contacto diretamente com o desenvolvedor.
+Para informações sobre acesso ou distribuição, entra em contacto diretamente com o desenvolvedor.
 
-## 📱 Contacto
+## 💌 Get in touch
 
-**Desenvolvedor:** M4rzzDnz
+**M4rzzDnz**
 
-**WhatsApp:** [Entrar em contacto](https://api.whatsapp.com/send/?phone=351912163759&text=Oi%20M4rzzDnz!)
+\<a href="[https://api.whatsapp.com/send/?phone=351912163759&text=Oi%20M4rzzDnz](https://api.whatsapp.com/send/?phone=351912163759\&text=Oi%20M4rzzDnz)!"> \<img src="[https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)"> \</a>
 
-**GitHub:** [M4rzzDnz](https://github.com/MR4zDn)
+\<a href="[https://github.com/MR4zDn](https://github.com/MR4zDn)"> \<img src="[https://img.shields.io/badge/GitHub-M4rzzDnz-24292f?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-M4rzzDnz-24292f?style=for-the-badge\&logo=github\&logoColor=white)"> \</a>
+
+\<br>\<br>
 
 ---
 
-<div align="center">
+### 🌸 Yuna Bot
 
-**Yuna Bot** 🌸
+*Respeite a Yuna. Ela está sempre lá.*
 
-*Automação, organização e simplicidade.*
+\<sub>Designed with care by M4rzzDnz · © 2026 All rights reserved.\</sub>
 
-© 2026 M4rzzDnz. All rights reserved.
-
-</div>
+\</div>
