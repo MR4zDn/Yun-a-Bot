@@ -20,7 +20,7 @@
 
 ## ✨ Sobre a Yuna
 
-A **Yuna Bot** é a tua assistente de automação para WhatsApp — pensada para deixar grupos mais leves, seguros e fáceis de administrar sem perder o toque acolhedor.
+A **Yuna Bot** é a tua assistente de automação para WhatsApp — pensada para deixar grupos mais leves, seguros e fáceis de administrar.
 
 > *"Menos bagunça nos chats, mais fluidez no dia a dia."* 🌷
 
